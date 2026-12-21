@@ -1,0 +1,6 @@
+# AW Dropship — 2026-12-21
+Source: https://www.aw-dropship.es/shipping and https://www.aw-dropship.es/preguntasfrecuentes
+Published net shipping reference for mainland Spain and Balearics: 0–1 kg EUR 2.95; 1–5 kg EUR 4; above 5 kg EUR 6.50. Preparation 1–2 business days plus transit 1–3 business days. No minimum order; possible EUR 1 + VAT surcharge below EUR 3 net merchandise. Wholesale prices and stock require registered account. Returns, exact postcode and product compliance remain unverified.
+At hypothetical retail EUR 24.99 incl 21% VAT, net shipping 2.95, fee reserve 1.20, returns reserve 1.50, target contribution EUR 5, maximum net merchandise cost EUR 10.00 (rounded down). No fixed costs or profit tax included. Not a verified product margin.
+Organic draft (not published): ¿Qué estilo de difusor elegirías para tu casa: minimalista o efecto llama? Estamos preparando una selección de ideas para el hogar.
+No live checkout, registration, orders or publication authorized by this document.
