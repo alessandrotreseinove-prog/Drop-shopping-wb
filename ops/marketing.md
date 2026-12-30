@@ -16,14 +16,19 @@ Pinterest: «Ideas prácticas y detalles para tu espacio. Selección de inspirac
 Descripción larga: «Drop Shopping explora objetos útiles y detalles de diseño para el día a día. Estamos preparando una selección; por ahora no aceptamos pedidos.»
 CTA de prelanzamiento: «¿Qué idea te gusta más? Guarda este vídeo.» Sin formularios ni datos personales.
 
-## Canales
-1. TikTok orgánico y Reels: reutilizar el mismo vídeo original, 9:16, 15–25 s, subtítulos españoles. Verificar tendencias y región en TikTok Creative Center antes de producir (no se ha medido volumen).
-2. Pinterest: 2 pines por concepto con contenido propio o licenciado. Buscar términos de hogar y organización, enlazar solo cuando haya sitio aprobado.
-3. YouTube Shorts: republicar clips originales sin marcas de agua.
+## Canales: prioridad basada en audiencia y formato
+CNMC, Panel de Hogares 2T 2026 (30/10/2026): uso habitual entre internautas semanales: Instagram 61,1%, Facebook 52,6%, TikTok 28,6%, Pinterest 12,1%. No es alcance orgánico ni probabilidad de compra. IAB Spain 2026, otra encuesta y metodología: Instagram 77% y YouTube 73% de penetración mensual. Las bases son distintas; no comparar cifras directamente. 
+Fuentes: https://www.cnmc.es/sites/default/files/editor_contenidos/Notas%20de%20prensa/2026/20261030_NP_Panel%20hogares_Usos%20Internet%20y%20servicios%20OTT.pdf#page=1
+https://iabspain.es/iab-spain-presenta-estudio-rrss-2026/
+
+1. Instagram Reels: canal inicial por uso habitual y encaje visual. Facebook: reutilizar clips donde encajen, participación local respetando normas.
+2. YouTube Shorts y TikTok orgánico: reutilizar el mismo vídeo original, 9:16, 15–25 s, subtítulos españoles. Verificar tendencias y región en TikTok Creative Center antes de producir (no se ha medido volumen).
+3. Pinterest: 2 pines por concepto con contenido propio o licenciado. Buscar términos de hogar y organización, enlazar solo cuando haya sitio aprobado.
 4. Google Search/Shopping: fichas gratuitas una vez verificados vendedor, sitio, catálogo, precio, disponibilidad, devoluciones y envío. No enviar feed demo. Google indica elegibilidad para Search, Shopping, Imágenes y otros espacios: https://support.google.com/merchants/answer/13889434?hl=es
 5. Grupos locales de Ibiza/Balears: participar solo cuando reglas lo permitan, sin spam; no enviar mensajes masivos. No asumir mercado local mayor que España.
 
 Herramienta de tendencias: https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=es
+Términos para comparar en Google Trends España, últimos 12 meses y últimos 90 días: organizador de cables, neceser de viaje, bolsa multiusos, organizador de escritorio, decoración mediterránea, regalo original. Comparar por grupos con un término común, no mezclar escalas relativas con volúmenes absolutos; no se han obtenido cifras de volumen ni ranking de búsquedas. Herramienta: https://trends.google.com/trends/
 
 ## Calendario de 14 días — textos en español
 | Día | Tema / formato | Gancho / copy | Señal |
