@@ -1,0 +1,2 @@
+supplier,sku,name,retail,unit_cost,shipping,handling,stock,pack,verified_at,evidence,compliance,returns,destination
+AW España,EXAMPLE-001,Ejemplo no real,29.90,8,2.95,0,,1,,,no,no,ES-IB
