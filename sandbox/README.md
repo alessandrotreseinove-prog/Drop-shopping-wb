@@ -1,0 +1,7 @@
+# Checkout Stripe — sandbox aislado
+
+No hay botón de compra en el escaparate, no hay dinero real y este módulo no se despliega en Cloudflare ni envía pedidos al proveedor. La referencia de 1 EUR es artificial y no representa el precio de un producto. Las pruebas automatizadas simulan las respuestas de Stripe: no confirman conexión a su API ni recepción de webhooks.
+
+Antes de probar una sesión Stripe real en modo test: confirmar la cuenta sandbox, instalar el SDK oficial `stripe` mediante el gestor de paquetes, crear una clave restringida exclusivamente de prueba con permiso de crear Checkout Sessions y guardarla en la gestión de secretos del entorno (nunca en código ni en el repositorio). Activar `DROP_STRIPE_SANDBOX=yes` y proporcionar `STRIPE_TEST_KEY` mediante ese entorno. Ejecutar `node sandbox/run.mjs` localmente. La sesión debe mostrar TEST y no se debe introducir una tarjeta real. La URL de retorno local no certifica el cobro.
+
+`node --test tests/*.test.mjs` verifica el contrato del SDK mediante dobles de prueba. El clasificador de eventos verifica la firma delegando al SDK, coteja sesión, importe, moneda y metadatos, y no produce efectos externos. Aún no se ha conectado a un endpoint webhook desplegado ni a un registro persistente de eventos, requisitos indispensables antes de activar pagos comerciales. La implementación de producción y la preparación de pedidos requieren una aprobación separada, datos fiscales, proveedor y costes confirmados, y reconciliación de fondos.
